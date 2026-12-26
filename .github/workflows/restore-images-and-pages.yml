@@ -1,0 +1,45 @@
+name: Restore hero images and enable Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode hero images
+        run: |
+          set -e
+          mkdir -p pricing
+          base64 -d _upload/hero_janne_puku_huvila.jpg.b64 > hero_janne_puku_huvila.jpg
+          base64 -d _upload/hero_janne_puku_huvila_mobile.jpg.b64 > hero_janne_puku_huvila_mobile.jpg
+          base64 -d _upload/pricing_hero_janne_puku_huvila.jpg.b64 > pricing/hero_janne_puku_huvila.jpg
+          git hash-object hero_janne_puku_huvila.jpg hero_janne_puku_huvila_mobile.jpg pricing/hero_janne_puku_huvila.jpg
+      - name: Commit decoded images
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hero_janne_puku_huvila.jpg hero_janne_puku_huvila_mobile.jpg pricing/hero_janne_puku_huvila.jpg
+          if git diff --cached --quiet; then
+            echo "images already committed"
+          else
+            git commit -m "Add hero images [skip ci]"
+            git push
+          fi
+      - name: Enable GitHub Pages from main /
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          gh api "repos/${{ github.repository }}/pages"
+          echo "GET_EXIT=$?"
+          gh api -X POST "repos/${{ github.repository }}/pages" -f "source[branch]=main" -f "source[path]=/" -F "build_type=legacy"
+          echo "POST_EXIT=$?"
+          gh api -X PUT "repos/${{ github.repository }}/pages" -f "source[branch]=main" -f "source[path]=/" -f "cname=nordicmanagementllc.com"
+          echo "PUT_EXIT=$?"
+          gh api "repos/${{ github.repository }}/pages"
