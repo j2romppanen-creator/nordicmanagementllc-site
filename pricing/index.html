@@ -7,7 +7,7 @@
 <meta name="description" content="Open a company in the UAE, Hong Kong, Georgia or Panama, starting at the prices shown. More options available also. Book a call with Nordic Management.">
 <meta name="theme-color" content="#0E0F12">
 <meta property="og:title" content="Nordic Management — Hello fellow Founder or CEO.">
-<meta property="og:description" content="Open a company in one of these jurisdictions starting at the prices shown — I'll help you out. More options available also.">
+<meta property="og:description" content="Open a company in one of these jurisdictions starting at the prices shown. I'll help you out. More options available also.">
 <meta property="og:image" content="hero_janne_puku_huvila.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230E0F12'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23C8A870' text-anchor='middle'%3ENM%3C/text%3E%3C/svg%3E">
@@ -384,6 +384,56 @@
   .path-tab { background: var(--card); }
   .path-tab[aria-selected="true"] { background: linear-gradient(180deg, rgba(200,168,112,0.14), var(--card)); }
   .path-panel, .bespoke-row { background: var(--card); }
+
+  /* EN | FI language switch */
+  .nav-end { display: flex; align-items: center; gap: 14px; margin-left: auto; min-width: 0; }
+  .lang-switch { display: inline-flex; align-items: center; gap: 2px; border: 1px solid var(--line-strong); border-radius: 999px; padding: 3px; flex: none; }
+  .lang-switch button { background: transparent; border: 0; color: var(--muted); font-size: 11.5px; letter-spacing: 0.12em; font-weight: 500; padding: 5px 9px; border-radius: 999px; cursor: pointer; line-height: 1; }
+  .lang-switch button[aria-pressed="true"] { background: var(--gold); color: #0D1015; }
+  .lang-switch .sep { color: var(--line-strong); font-size: 11px; }
+  /* Who it's built for */
+  .built-for { margin-top: 22px; border: 1px solid var(--line); padding: 22px 26px; display: grid; grid-template-columns: 190px 1fr; gap: 18px; align-items: center; }
+  .built-for .eyebrow { white-space: nowrap; }
+  .built-for ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .built-for li { border: 1px solid var(--line-strong); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--ivory); line-height: 1.3; }
+  @media (max-width: 760px) { .built-for { grid-template-columns: 1fr; gap: 12px; padding: 20px 18px; } }
+  @media (max-width: 640px) { .nav-end { gap: 8px; } .lang-switch button { padding: 5px 7px; font-size: 11px; } .built-for li { font-size: 13px; padding: 6px 12px; } }
+
+  .start-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+  .start-step { padding: 28px 30px 8px 0; }
+  .start-step + .start-step { padding-left: 30px; border-left: 1px solid var(--line); }
+  .start-step .num { font-family: var(--serif); font-size: 52px; line-height: 0.9; color: transparent; -webkit-text-stroke: 1px var(--gold); }
+  .start-step h3 { font-size: 28px; line-height: 1.12; margin-top: 14px; }
+  .start-step p { color: var(--muted); margin-top: 10px; font-size: 15px; }
+  @media (max-width: 760px) { .start-steps { grid-template-columns: 1fr; } .start-step { padding: 22px 0; } .start-step + .start-step { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } }
+
+  @media (max-width: 1320px) { .nav-links a:not(.btn) { display: none; } }
+  @media (min-width: 701px) and (max-width: 1100px) { .table-scroll { overflow-x: auto; } }
+  @media (max-width: 480px) {
+    .nav { gap: 8px; }
+    .nav-end { gap: 6px; }
+    .brand .mark { font-size: 13px !important; letter-spacing: 0.05em !important; }
+    .nav-links .btn-sm { padding: 8px 10px; font-size: 11px; letter-spacing: 0.04em; }
+    .lang-switch { padding: 2px; }
+    .lang-switch button { padding: 5px 6px; font-size: 10.5px; }
+  }
+
+  .book-grid > *, .hero-grid > *, .bank-grid > * { min-width: 0; }
+  .book-grid input, .book-grid select, .book-grid textarea { max-width: 100%; min-width: 0; }
+  .contact-item .v, .channel .v { overflow-wrap: anywhere; }
+
+  @media (max-width: 400px) {
+    .brand .mark { font-size: 12px !important; letter-spacing: 0.03em !important; }
+    .nav-links .btn-sm { padding: 8px 8px; font-size: 10.5px; }
+    .lang-switch button { padding: 5px 5px; font-size: 10px; letter-spacing: 0.08em; }
+  }
+
+  @media (max-width: 400px) { .brand .mark { font-size: 11px !important; letter-spacing: 0.01em !important; } .nav-end, .nav { gap: 5px; } }
+
+  @media (max-width: 700px) { .table-scroll td, .table-scroll th { overflow-wrap: anywhere; } .table-scroll td[data-label]::before { overflow-wrap: normal; } }
+  .brand, .brand .mark { white-space: nowrap; flex: none; }
+
+  .lang-switch button { min-height: 32px; min-width: 32px; padding-top: 8px; padding-bottom: 8px; }
 </style>
 </head>
 <body>
@@ -393,6 +443,7 @@
     <a class="brand" href="#top" aria-label="Nordic Management">
       <span class="mark">Nordic Management</span>
     </a>
+    <div class="nav-end">
     <nav class="nav-links" aria-label="Primary">
       <a href="#paths">Who We Help</a>
       <a href="#jurisdictions">Jurisdictions</a>
@@ -400,8 +451,12 @@
       <a href="#admin">Admin</a>
       <a href="#banking">Banking</a>
       <a href="#deals">How We Work</a>
-      <a class="btn btn-gold btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer" data-booking="google-form">Book a Call (Google Form)</a>
+      <a class="btn btn-gold btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer" data-booking="google-form">Free Call</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button><span class="sep" aria-hidden="true">|</span><button type="button" data-lang="fi" aria-pressed="false" lang="fi">FI</button>
+    </div>
+    </div>
   </div>
 </header>
 
@@ -413,10 +468,10 @@
       <div>
         <div class="eyebrow">Nordic Management · International Company Formation</div>
         <h1>Hello fellow Founder or CEO.</h1>
-        <p class="sub">Open a company in one of these jurisdictions starting at the prices shown — I'll help you out.</p>
+        <p class="sub">Open a company in one of these jurisdictions starting at the prices shown. I'll help you out.</p>
         <div class="more-line">More options available also.</div>
         <div class="hero-cta">
-          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer" data-booking="google-form">Book a Call (Google Form)</a>
+          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer" data-booking="google-form">Book a Free Call (Google Form)</a>
           <a class="btn btn-ghost" href="#savings">Calculate Your Savings</a>
         </div>
         <div class="hero-prices" aria-label="Starting prices">
@@ -457,7 +512,7 @@
       <div class="path-panel" role="tabpanel" id="panel-tax" aria-labelledby="tab-tax">
         <div>
           <div class="q">The right jurisdiction, a working bank account and books that stay clean.</div>
-          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Call (Google Form)</a>
+          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Free Call (Google Form)</a>
         </div>
         <ul class="path-items">
           <li><b>Jurisdictions &amp; trusts</b><span>UAE, Switzerland, Hong Kong, Georgia, Panama, US LLC, Cyprus and trust structures.</span></li>
@@ -471,7 +526,7 @@
         <div>
           <div class="q">Feel overworked or burnt out? Call me and save yourself from the headache.</div>
           <p class="pd">Formation is only the start. I step in across tax, structure, growth, AI automation and sourcing so you can focus on leading.</p>
-          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Call (Google Form)</a>
+          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Free Call (Google Form)</a>
         </div>
         <ul class="path-items">
           <li><b>Business consulting &amp; revenue growth</b><span>Commercial strategy, margin expansion and scaling across markets.</span></li>
@@ -486,7 +541,7 @@
         <div>
           <div class="q">Have an idea, no capital, or don't know where to start? Call me and we'll make it work.</div>
           <p class="pd">Even without your own warehouse, through the right partnerships, and by securing funding through VC, EU grants, angel investors, or our own investment fund if seen fit.</p>
-          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Call (Google Form)</a>
+          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Free Call (Google Form)</a>
         </div>
         <ul class="path-items">
           <li><b>Launch asset-light</b><span>Start without your own warehouse through vetted operational partnerships.</span></li>
@@ -496,6 +551,24 @@
       </div>
     </div>
   </section>
+
+  <!-- WHO IT'S BUILT FOR -->
+  <section class="section built-section" id="built-for" style="padding-top:0;border-top:0">
+    <div class="wrap">
+      <div class="built-for">
+        <div class="eyebrow">Who It's Built For</div>
+        <ul>
+          <li>Digital Nomads</li>
+          <li>Aspiring Nomads</li>
+          <li>Starting &amp; Growing E-Commerce Founders</li>
+          <li>Consultants &amp; Advisors</li>
+          <li>Remote Workers</li>
+          <li>Tax-Conscious Entrepreneurs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 
   <!-- 3. JURISDICTIONS -->
   <section class="section" id="jurisdictions">
@@ -635,7 +708,7 @@
       <div class="section-head">
         <div class="eyebrow">Minimal Admin</div>
         <h2>Accounting and audit, kept simple.</h2>
-        <p class="lead">A company only helps if it is easy to run. Here is how bookkeeping, audit and annual filing compare — and where turnkey local compliance support takes the work off your desk.</p>
+        <p class="lead">A company only helps if it is easy to run. Here is how bookkeeping, audit and annual filing compare, and where turnkey local compliance support takes the work off your desk.</p>
       </div>
       <div class="admin-grid">
         <article class="acard">
@@ -755,16 +828,42 @@
     </div>
   </section>
 
-  <section class="section book" id="book">
+    <!-- HOW WE START -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How We Start</div>
+        <h2>Three clear steps.</h2>
+      </div>
+      <div class="start-steps">
+        <article class="start-step">
+          <div class="num">01</div>
+          <h3>Free Initial Scoping Call</h3>
+          <p>Book a free 20-minute scoping call via the Google Form. No upfront fee. We map your residency, business model, banking path and jurisdiction fit.</p>
+        </article>
+        <article class="start-step">
+          <div class="num">02</div>
+          <h3>Onboarding Deposit</h3>
+          <p>To reserve and initiate the project after the call, pay the onboarding deposit online: a €500 booking deposit credited toward formation, or a €2,000 kickoff deposit.</p>
+        </article>
+        <article class="start-step">
+          <div class="num">03</div>
+          <h3>Company Opening &amp; Execution</h3>
+          <p>Full company opening and execution launch upon final balance payment.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+<section class="section book" id="book">
     <div class="wrap book-grid">
       <div>
         <div class="eyebrow">Book a Call</div>
         <h2 style="font-size:clamp(38px,4.6vw,60px);line-height:1.05;margin-top:14px">Let's structure your next move.</h2>
-        <p class="lead" style="margin-top:18px;color:var(--muted);font-size:17px">Tell me where you live, how you trade and where you bank. I'll help you choose the right jurisdiction — more options available also.</p>
+        <p class="lead" style="margin-top:18px;color:var(--muted);font-size:17px">Tell me where you live, how you trade and where you bank. I'll help you choose the right jurisdiction. More options available also.</p>
         <div class="gf-booking" id="googleFormBooking">
           <div class="k">Primary booking</div>
-          <p>Book a call through the Google Form. Share a few details and choose the jurisdiction you are interested in, including Switzerland, US LLC, Cyprus or a trust structure.</p>
-          <a class="btn btn-gold" id="googleFormCta" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer" data-google-form-url="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform">Book a Call (Google Form)</a>
+          <p>Book a free call through the Google Form. No upfront fee. Share a few details and choose the jurisdiction you are interested in, including Switzerland, US LLC, Cyprus or a trust structure.</p>
+          <a class="btn btn-gold" id="googleFormCta" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer" data-google-form-url="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform">Book a Free Call (Google Form)</a>
         </div>
         <div class="contact-list">
           <a class="contact-item" href="https://instagram.com/janneromppanenn" target="_blank" rel="noopener">
@@ -838,7 +937,7 @@
 <footer>
   <div class="wrap foot">
     <div class="foot-cta">
-      <a class="btn btn-gold btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Call (Google Form)</a>
+      <a class="btn btn-gold btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSdeJcW-Z8DUOfepaFYxh7cosFZXH7upnopksSy5s6ld8EPDPw/viewform" target="_blank" rel="noopener noreferrer">Book a Free Call (Google Form)</a>
       <a href="https://wa.me/358451263871" target="_blank" rel="noopener noreferrer">WhatsApp +358 45 126 3871</a>
       <a href="mailto:janne@nordicmanagementllc.com">janne@nordicmanagementllc.com</a>
       <a href="https://instagram.com/janneromppanenn" target="_blank" rel="noopener noreferrer">DM @janneromppanenn</a>
@@ -976,6 +1075,451 @@
     });
     select(0, false);
   })();
+</script>
+
+<script id="nm-i18n">
+(function () {
+  var FI = {
+ "Who We Help": "Kenelle autamme",
+ "Jurisdictions": "Kohdemaat",
+ "Tax Impact": "Verovaikutus",
+ "How We Work": "Näin toimimme",
+ "Process": "Prosessi",
+ "FAQ": "UKK",
+ "Book a Call": "Varaa puhelu",
+ "Private International Structuring · Switzerland · UAE · Hong Kong · Georgia · Panama": "Kansainvälinen yksityinen strukturointi · Sveitsi · UAE · Hongkong · Georgia · Panama",
+ "Hello fellow Founder or CEO.": "Hei, arvoisa perustaja tai toimitusjohtaja.",
+ "Keep More of What You Build.": "Pidä enemmän siitä, mitä rakennat.",
+ "Scale Without Borders.": "Kasva ilman rajoja.",
+ "Direct, execution-first company formation, banking preparation and global expansion across Switzerland, the UAE, Hong Kong, Georgia, Panama, US LLC and Cyprus, plus bespoke multi-jurisdiction structures. More options available upon request.": "Suoraa ja toteutuskeskeistä yrityksen perustamista, pankkivalmiuden rakentamista ja kansainvälistä kasvua Sveitsissä, Arabiemiirikunnissa, Hongkongissa, Georgiassa, Panamassa, US LLC -yhtiönä ja Kyproksella sekä räätälöityjä usean maan rakenteita. Lisää vaihtoehtoja pyynnöstä.",
+ "Direct, execution-first company formation, banking preparation and global expansion across Switzerland, the UAE, Hong Kong, Georgia, Panama, US LLC and Cyprus. More options available upon request.": "Suoraa ja toteutuskeskeistä yrityksen perustamista, pankkivalmiuden rakentamista ja kansainvälistä kasvua Sveitsissä, Arabiemiirikunnissa, Hongkongissa, Georgiassa, Panamassa, US LLC -yhtiönä ja Kyproksella. Lisää vaihtoehtoja pyynnöstä.",
+ "Tailored to your structure. Clear fixed-fee scope provided after an initial scoping call.": "Räätälöity rakenteesi mukaan. Selkeä kiinteähintainen laajuus annetaan ensimmäisen kartoituspuhelun jälkeen.",
+ "The initial scoping call is free. Tailored to your structure, with a clear fixed-fee scope provided after that call.": "Ensimmäinen kartoituspuhelu on maksuton. Räätälöity rakenteesi mukaan, ja selkeä kiinteähintainen laajuus annetaan puhelun jälkeen.",
+ "Janne Romppanen in a dark double-breasted suit in front of a villa": "Janne Romppanen tummassa kaksirivisessä puvussa huvilan edustalla",
+ "Private Advisory": "Yksityinen neuvonanto",
+ "Request a Private Call": "Pyydä yksityinen puhelu",
+ "Simulate Tax Impact": "Laske verovaikutus",
+ "Core jurisdictions": "Keskeiset kohdemaat",
+ "Switzerland": "Sveitsi",
+ "Hong Kong": "Hongkong",
+ "More Options Available": "Lisää vaihtoehtoja saatavilla",
+ "01 / Who We Help": "01 / Kenelle autamme",
+ "Pick your starting point.": "Valitse lähtökohtasi.",
+ "Who we help": "Kenelle autamme",
+ "Tax, Structures & Banking": "Verotus, rakenteet ja pankkiasiat",
+ "Overworked Founder? Scale & Automate": "Ylikuormittunut perustaja? Skaalaa ja automatisoi",
+ "Have an Idea? Start Lean & Get Funded": "Onko idea? Aloita kevyesti ja hanki rahoitus",
+ "The right jurisdiction, a working bank account and books that stay clean.": "Oikea kohdemaa, toimiva pankkitili ja kirjanpito, joka pysyy kunnossa.",
+ "Book a Call via Google Form": "Varaa maksuton puhelu Google Formsilla",
+ "Jurisdictions & trusts": "Kohdemaat ja trustit",
+ "UAE, Switzerland, Hong Kong, Georgia, Panama, US LLC, Cyprus and trust structures.": "UAE, Sveitsi, Hongkong, Georgia, Panama, US LLC, Kypros ja trust-rakenteet.",
+ "Corporate bank account opening": "Yrityksen pankkitilin avaus",
+ "Structured multi-currency corporate and private banking onboarding.": "Jäsennelty monivaluuttaisten yritys- ja private banking -tilien avaus.",
+ "Verified & automated accounting": "Varmennettu ja automatisoitu kirjanpito",
+ "Audit-ready books and automated bookkeeping pipelines.": "Tilintarkastusvalmis kirjanpito ja automatisoidut kirjanpitoprosessit.",
+ "Seamless transition": "Saumaton siirtyminen",
+ "Contracts, invoicing, banking and accounting moved over with zero disruption.": "Sopimukset, laskutus, pankkiasiat ja kirjanpito siirretään ilman katkoksia.",
+ "Tax planning & advisory": "Verosuunnittelu ja veroneuvonta",
+ "Ongoing tax strategy and retrospective prior-year tax planning reviews.": "Jatkuva verostrategia ja menneiden tilikausien verosuunnittelun läpikäynti.",
+ "Feel overworked or burnt out? Call me and save yourself from the headache.": "Tunnetko itsesi ylikuormittuneeksi tai loppuun palaneeksi? Soita minulle ja säästä itsesi päänsäryltä.",
+ "Formation is only the start. I step in across tax, structure, growth, AI automation and sourcing so you can focus on leading.": "Perustaminen on vasta alku. Tulen mukaan verotukseen, rakenteeseen, kasvuun, tekoälyautomaatioon ja hankintoihin, jotta voit keskittyä johtamiseen.",
+ "Business consulting & revenue growth": "Yrityskonsultointi ja liikevaihdon kasvatus",
+ "Commercial strategy, margin expansion and scaling across markets.": "Liiketoimintastrategia, katteiden kasvattaminen ja skaalaus eri markkinoille.",
+ "AI optimization, RFQ & sales automation": "Tekoälyoptimointi sekä tarjouspyyntö- ja myyntiautomaatio",
+ "Practical AI workflows that take routine work off your desk.": "Käytännölliset tekoälytyönkulut, jotka siirtävät rutiinityöt pois pöydältäsi.",
+ "Procurement channel optimization": "Hankintakanavien optimointi",
+ "Supply-chain and sourcing channels tuned to cut overhead and hours.": "Toimitus- ja hankintakanavat viritetään vähentämään kuluja ja työtunteja.",
+ "B2G trading & government contracting": "B2G-kauppa ja julkiset hankinnat",
+ "International public tenders, B2G supply and cross-border deals.": "Kansainväliset julkiset tarjouskilpailut, B2G-toimitukset ja rajat ylittävät kaupat.",
+ "Platform building team & connections": "Alustanrakennustiimi ja verkostot",
+ "A dedicated build team and warm introductions to vetted partners.": "Oma rakennustiimi ja suorat esittelyt tarkistetuille kumppaneille.",
+ "Board advisory & executive sparring": "Hallitusneuvonta ja johdon sparraus",
+ "Independent board-level advice and hands-on execution backing.": "Riippumatonta hallitustason neuvontaa ja käytännön tukea toteutukseen.",
+ "Have an idea, no capital, or don't know where to start? Call me and we'll make it work.": "Onko sinulla idea, mutta ei pääomaa tai et tiedä, mistä aloittaa? Soita minulle, niin saamme sen toimimaan.",
+ "Even without your own warehouse, through the right partnerships, and by securing funding through VC, EU grants, angel investors, or our own investment fund if seen fit.": "Myös ilman omaa varastoa, oikeiden kumppanuuksien avulla ja hankkimalla rahoitusta pääomasijoittajilta, EU-tuista, enkelisijoittajilta tai omasta sijoitusrahastostamme, jos se katsotaan sopivaksi.",
+ "Launch asset-light": "Aloita kevyesti ilman raskaita investointeja",
+ "Start without your own warehouse through vetted operational partnerships.": "Aloita ilman omaa varastoa tarkistettujen operatiivisten kumppanuuksien kautta.",
+ "Platform building team & warm connections": "Alustanrakennustiimi ja suorat yhteydet",
+ "The build team and introductions that get the idea moving.": "Rakennustiimi ja esittelyt, jotka saavat idean liikkeelle.",
+ "Secure funding": "Rahoituksen hankinta",
+ "VC, EU grants, angel investors, or our own investment fund where fit.": "Pääomasijoittajat, EU-tuet, enkelisijoittajat tai oma sijoitusrahastomme, kun se sopii.",
+ "02 / Jurisdictions": "02 / Kohdemaat",
+ "Five core jurisdictions. Each chosen for a reason.": "Viisi keskeistä kohdemaata. Jokainen valittu syystä.",
+ "Switzerland, the UAE, Hong Kong, Georgia and Panama serve different founders, trade flows and banking paths.": "Sveitsi, UAE, Hongkong, Georgia ja Panama palvelevat erilaisia perustajia, kauppavirtoja ja pankkipolkuja.",
+ "Core · European base": "Ydinmaa · Eurooppalainen tukikohta",
+ "Tax-efficient and canton-dependent: effective ordinary corporate tax of roughly 11.7% to 20.5% in 2026, federal, cantonal and communal combined.": "Verotehokas ja kantonista riippuva: efektiivinen tavallinen yhteisövero on vuonna 2026 noin 11,7–20,5 %, kun liittovaltion, kantonin ja kunnan verot lasketaan yhteen.",
+ "Core · Global hub": "Ydinmaa · Kansainvälinen keskus",
+ "0% corporate tax on taxable income up to AED 375,000, and 9% above. Qualifying Free Zone income may be taxed at 0%.": "0 % yhteisövero verotettavaan tuloon 375 000 AED:iin asti ja 9 % sen yli. Ehdot täyttävän vapaa-alueen tulo voidaan verottaa 0 %:n mukaan.",
+ "Core · Asia trade": "Ydinmaa · Aasian kauppa",
+ "Two-tier profits tax: 8.25% on the first HKD 2 million and 16.5% above. 0% on qualifying offshore profits, subject to an offshore claim.": "Kaksiportainen voittovero: 8,25 % ensimmäiseen 2 miljoonaan HKD:iin asti ja 16,5 % sen yli. 0 % ehdot täyttäville offshore-voitoille, jos offshore-vaatimus hyväksytään.",
+ "Core · Lean base": "Ydinmaa · Kevyt tukikohta",
+ "0% on retained LLC profits, and 15% when profits are distributed. A 1% small business regime exists for qualifying sole proprietors.": "0 % LLC-yhtiön pidätetyistä voitoista ja 15 %, kun voitot jaetaan. Ehdot täyttäville yksityisille elinkeinonharjoittajille on 1 %:n pienyritysjärjestelmä.",
+ "Core · Territorial": "Ydinmaa · Alueellinen verotus",
+ "0% on foreign-sourced income under the territorial system.": "0 % ulkomailta saadusta tulosta alueellisen verojärjestelmän mukaan.",
+ "General overview only. Tax and compliance obligations depend on entity type, licence, activity, canton or zone, and size, and can change. Outcomes depend on personal tax residency, management and control, CFC rules and economic substance.": "Vain yleinen katsaus. Vero- ja muut velvoitteet riippuvat yhtiömuodosta, luvasta, toiminnasta, kantonista tai alueesta sekä koosta, ja ne voivat muuttua. Lopputulos riippuu henkilökohtaisesta verotuksellisesta asuinpaikasta, johdosta ja määräysvallasta, väliyhteisösäännöistä ja taloudellisesta substanssista.",
+ "Bespoke & Ask for Quote": "Räätälöity ja tarjouspyynnöstä",
+ "Cyprus": "Kypros",
+ "Ask for quote": "Pyydä tarjous",
+ "Trust structures available also.": "Myös trust-rakenteet ovat saatavilla.",
+ "03 / Tax Impact": "03 / Verovaikutus",
+ "Tax Impact & Capital Retention": "Verovaikutus ja pääoman säilyttäminen",
+ "See how much of your profit stays in the company.": "Katso, kuinka suuri osa voitosta jää yritykseen.",
+ "Choose an annual profit and compare an illustrative combined corporate and dividend burden of about 48% in typical high-tax Europe with Switzerland and each core jurisdiction.": "Valitse vuosivoitto ja vertaa tyypillisen korkean verotuksen Euroopan noin 48 %:n havainnollistavaa yhteisö- ja osinkoverorasitusta Sveitsiin ja kuhunkin keskeiseen kohdemaahan.",
+ "Annual profit": "Vuosivoitto",
+ "Annual profit presets": "Vuosivoiton pikavalinnat",
+ "Annual profit in euros": "Vuosivoitto euroina",
+ "Georgia profits:": "Georgian voitot:",
+ "Georgia profit treatment": "Georgian voittojen käsittely",
+ "Retained (0%)": "Pidätetyt (0 %)",
+ "Distributed (15%)": "Jaetut (15 %)",
+ "Jurisdiction": "Kohdemaa",
+ "Illustrative tax": "Havainnollistava vero",
+ "Effective rate": "Efektiivinen veroaste",
+ "Kept after tax": "Jäljelle verojen jälkeen",
+ "Difference vs. high-tax Europe": "Ero korkean verotuksen Eurooppaan",
+ "Illustrative estimates for comparison only. Actual tax outcomes depend on personal tax residency, management and control, CFC rules, and economic substance.": "Havainnollistavat arviot vain vertailua varten. Todellinen verotus riippuu henkilökohtaisesta verotuksellisesta asuinpaikasta, johdosta ja määräysvallasta, väliyhteisösäännöistä ja taloudellisesta substanssista.",
+ "Basis of comparison": "Vertailun perusteet",
+ "High-tax Europe:": "Korkean verotuksen Eurooppa:",
+ "illustrative 48% combined corporate, dividend and personal burden.": "havainnollistava 48 %:n yhdistetty yhteisö-, osinko- ja henkilöverorasitus.",
+ "Switzerland:": "Sveitsi:",
+ "illustrative 14.4% ordinary corporate tax, the 2026 cantonal average. Canton choice changes the result.": "havainnollistava 14,4 %:n tavallinen yhteisövero, vuoden 2026 kantonien keskiarvo. Kantonin valinta muuttaa tulosta.",
+ "UAE:": "UAE:",
+ "0% up to AED 375,000 of taxable income (about €95,400), 9% above.": "0 % verotettavaan tuloon 375 000 AED:iin asti (noin 95 400 €) ja 9 % sen yli.",
+ "Hong Kong:": "Hongkong:",
+ "qualifying offshore profits at 0%, subject to an offshore claim.": "ehdot täyttävät offshore-voitot 0 %, jos offshore-vaatimus hyväksytään.",
+ "Georgia:": "Georgia:",
+ "0% retained, 15% distributed.": "0 % pidätetyistä ja 15 % jaetuista voitoista.",
+ "Panama:": "Panama:",
+ "foreign-sourced income at 0%.": "ulkomailta saatu tulo 0 %.",
+ "Map Your Structure on a Call": "Kartoita rakenteesi puhelussa",
+ "04 / Compliance & Banking": "04 / Velvoitteet ja pankkiasiat",
+ "Minimal Admin · Bank-Ready Setup": "Kevyt hallinto · Pankkivalmis kokonaisuus",
+ "Light to run. Ready for the bank.": "Kevyt ylläpitää. Valmis pankkia varten.",
+ "A structure only helps if it is easy to operate and able to receive, hold and move money.": "Rakenne auttaa vain, jos sitä on helppo pyörittää ja se pystyy vastaanottamaan, säilyttämään ja siirtämään rahaa.",
+ "Accounting & Audit Simplicity": "Yksinkertainen kirjanpito ja tilintarkastus",
+ "Streamlined annual compliance.": "Sujuvat vuosittaiset velvoitteet.",
+ "Minimal local admin overhead": "Vähäinen paikallinen hallinto",
+ "Digital filings and clear annual routines in most core jurisdictions.": "Sähköiset ilmoitukset ja selkeät vuosirutiinit useimmissa keskeisissä kohdemaissa.",
+ "Coordinated local accountants and auditors": "Koordinoidut paikalliset kirjanpitäjät ja tilintarkastajat",
+ "Bookkeeping, tax returns, statutory audits and renewals handled with vetted local partners.": "Kirjanpito, veroilmoitukset, lakisääteiset tilintarkastukset ja uusinnat hoidetaan tarkistettujen paikallisten kumppaneiden kanssa.",
+ "Verified and automated": "Varmennettu ja automatisoitu",
+ "Automated bookkeeping flows that stay audit-ready throughout the year.": "Automatisoidut kirjanpitovirrat, jotka pysyvät tilintarkastusvalmiina koko vuoden.",
+ "Annual audit": "Vuosittainen tilintarkastus",
+ "Depends on company size": "Riippuu yrityksen koosta",
+ "Depends on zone, licence and revenue": "Riippuu alueesta, luvasta ja liikevaihdosta",
+ "Statutory audit required": "Lakisääteinen tilintarkastus vaaditaan",
+ "Generally only larger or regulated companies": "Yleensä vain suuremmat tai säännellyt yritykset",
+ "No general statutory audit": "Ei yleistä lakisääteistä tilintarkastusta",
+ "Corporate Banking & Multi-Currency Treasury": "Yrityspankkipalvelut ja monivaluuttainen kassanhallinta",
+ "Accounts that work across borders.": "Tilit, jotka toimivat rajojen yli.",
+ "Currencies": "Valuutat",
+ "Multi-currency corporate accounts": "Monivaluuttaiset yritystilit",
+ "Hold and convert major currencies in one operating setup.": "Säilytä ja vaihda päävaluuttoja yhdessä kokonaisuudessa.",
+ "Cross-border wires": "Rajat ylittävät maksut",
+ "Receive client payments globally and pay suppliers through SWIFT and SEPA.": "Vastaanota asiakasmaksuja maailmanlaajuisesti ja maksa toimittajille SWIFTin ja SEPAn kautta.",
+ "Bank-ready KYC and AML preparation": "Pankkivalmis KYC- ja rahanpesunestovalmistelu",
+ "Business plan, contracts and source-of-funds file prepared to the standard banks expect.": "Liiketoimintasuunnitelma, sopimukset ja varojen alkuperää koskeva aineisto valmistellaan pankkien edellyttämälle tasolle.",
+ "Private banking introductions": "Private banking -esittelyt",
+ "Warm introductions to private banking partners where the profile fits.": "Suorat esittelyt private banking -kumppaneille, kun profiili sopii.",
+ "Bank accounts and treasury terms are always subject to each bank's independent due diligence and onboarding approval (typically 4 to 12 weeks).": "Pankkitilit ja kassanhallinnan ehdot riippuvat aina kunkin pankin omasta selonottovelvollisuudesta ja asiakkuuden hyväksynnästä (yleensä 4–12 viikkoa).",
+ "05 / Process": "05 / Prosessi",
+ "How Engagement Works": "Näin yhteistyö etenee",
+ "Three private steps.": "Kolme luottamuksellista vaihetta.",
+ "Free Initial Scoping Call": "Maksuton ensimmäinen kartoituspuhelu",
+ "Book a free 20-minute scoping call via the Google Form. No upfront fee. We map your residency, business model, banking path and jurisdiction fit.": "Varaa maksuton 20 minuutin kartoituspuhelu Google Formsilla. Ei ennakkomaksua. Kartoitamme asuinpaikkasi, liiketoimintamallisi, pankkipolun ja sopivan kohdemaan.",
+ "Online Deposit to Reserve Your Slot": "Verkkomaksu paikan varaamiseksi",
+ "After the call, once the scope is agreed, you pay an online deposit to reserve your slot and begin preparation. You receive the written structure and fixed-fee scope in writing.": "Puhelun jälkeen, kun laajuudesta on sovittu, maksat verkossa varausmaksun, jolla varaat paikkasi ja valmistelu alkaa. Saat kirjallisen rakennesuunnitelman ja kiinteähintaisen laajuuden.",
+ "Company Opening & Execution": "Yrityksen avaaminen ja toteutus",
+ "Full company opening and execution launch upon final balance payment.": "Yrityksen täysimääräinen avaaminen ja toteutus käynnistyvät, kun loppumaksu on maksettu.",
+ "The initial scoping call is free. The online deposit to reserve your slot and begin preparation comes only after the call, once the scope is agreed.": "Ensimmäinen kartoituspuhelu on maksuton. Verkkomaksu paikan varaamiseksi ja valmistelun aloittamiseksi tulee vasta puhelun jälkeen, kun laajuudesta on sovittu.",
+ "06 / FAQ": "06 / UKK",
+ "Executive FAQ": "Usein kysytyt kysymykset",
+ "Questions founders ask first.": "Kysymykset, jotka perustajat kysyvät ensin.",
+ "How do home-country tax residency, CFC rules and substance work?": "Miten kotimaan verotuksellinen asuinpaikka, väliyhteisösäännöt ja substanssi toimivat?",
+ "A foreign company does not change where you are personally tax resident. If you keep living in and managing the business from a high-tax country, that country may still tax the company's profits under controlled foreign company (CFC) or place-of-management rules. Real substance, meaning local management, people, office and decision-making, and in many cases a genuine change of personal residency, is what makes a structure defensible. We map this openly on the scoping call and involve qualified local tax advisors where needed.": "Ulkomainen yhtiö ei muuta sitä, missä olet henkilökohtaisesti verotuksellisesti asuva. Jos asut edelleen korkean verotuksen maassa ja johdat liiketoimintaa sieltä, kyseinen maa voi edelleen verottaa yhtiön voittoja väliyhteisösääntöjen tai johdon sijaintipaikan perusteella. Todellinen substanssi eli paikallinen johto, henkilöstö, toimisto ja päätöksenteko sekä monissa tapauksissa aito henkilökohtaisen asuinpaikan vaihto tekevät rakenteesta kestävän. Käymme tämän avoimesti läpi kartoituspuhelussa ja otamme tarvittaessa mukaan pätevät paikalliset veroneuvojat.",
+ "How realistic is corporate bank account opening and how long does it take?": "Kuinka realistista yrityksen pankkitilin avaaminen on ja kauanko se kestää?",
+ "Incorporation is usually quick; the bank account takes longer. Onboarding for non-resident owners typically takes 4 to 12 weeks and depends on your profile, activity, source of funds and the bank's own due diligence. Some banks ask for a video or in-person meeting or evidence of substance. No account can be guaranteed, but a complete, bank-ready file and the right choice of bank materially improve the outcome.": "Perustaminen on yleensä nopeaa, mutta pankkitili vie pidempään. Ulkomailla asuvien omistajien asiakkuuden avaus kestää tyypillisesti 4–12 viikkoa ja riippuu profiilistasi, toiminnasta, varojen alkuperästä ja pankin omasta selonotosta. Jotkin pankit pyytävät videotapaamista tai tapaamista kasvokkain tai näyttöä substanssista. Tiliä ei voida taata, mutta täydellinen pankkivalmis aineisto ja oikea pankkivalinta parantavat lopputulosta olennaisesti.",
+ "How is pricing structured and what is included?": "Miten hinnoittelu rakentuu ja mitä siihen sisältyy?",
+ "Every engagement is bespoke. The scope is tailored to your chosen jurisdiction, licensing, banking complexity and compliance scope, and can include formation, bank-ready documentation, introductions and local accounting setup. You receive a transparent fixed fee quoted in writing within 48 hours of the scoping call, with no hidden costs. US LLC, Cyprus and trust structures are scoped the same way: ask for quote.": "Jokainen toimeksianto on räätälöity. Laajuus sovitetaan valitsemaasi kohdemaahan, lupiin, pankkiasioiden vaativuuteen ja velvoitteisiin, ja siihen voi sisältyä perustaminen, pankkivalmis dokumentaatio, esittelyt ja paikallisen kirjanpidon käynnistys. Saat läpinäkyvän kiinteän hinnan kirjallisena 48 tunnin kuluessa kartoituspuhelusta, ilman piilokuluja. US LLC, Kypros ja trust-rakenteet määritellään samalla tavalla: pyydä tarjous.",
+ "What happens during the initial consultation call?": "Mitä ensimmäisellä konsultaatiopuhelulla tapahtuu?",
+ "The call is free and takes about 20 minutes. It is confidential and without obligation. We discuss your current tax residency, business model, expected profit level, clients and suppliers, banking needs and timeline. You leave with a clear view of which jurisdictions or structures fit, what substance is required and what the next steps would be.": "Puhelu on maksuton ja kestää noin 20 minuuttia. Se on luottamuksellinen eikä sido sinua. Käymme läpi nykyisen verotuksellisen asuinpaikkasi, liiketoimintamallin, odotetun voittotason, asiakkaat ja toimittajat, pankkitarpeet ja aikataulun. Saat selkeän kuvan siitä, mitkä kohdemaat tai rakenteet sopivat, millaista substanssia tarvitaan ja mitkä olisivat seuraavat askeleet.",
+ "Are trust structures available?": "Ovatko trust-rakenteet saatavilla?",
+ "Yes. Trust structures available also. Trusts and similar holding arrangements can support asset protection, succession and long-term ownership. They are scoped privately with vetted legal partners and must be aligned with your residency, reporting and tax obligations.": "Kyllä. Myös trust-rakenteet ovat saatavilla. Trustit ja vastaavat omistusjärjestelyt voivat tukea omaisuuden suojaa, sukupolvenvaihdosta ja pitkäaikaista omistusta. Ne suunnitellaan luottamuksellisesti tarkistettujen lakikumppaneiden kanssa, ja niiden on oltava linjassa asuinpaikkasi, raportointi- ja verovelvoitteidesi kanssa.",
+ "Alignment": "Yhteinen etu",
+ "How We Structure Deals": "Näin sovimme yhteistyöstä",
+ "Scale without adding capital or diluting shares.": "Skaalaa ilman lisäpääomaa tai osakkeiden laimentamista.",
+ "Profit-based deals preferred.": "Suosimme tulospohjaisia sopimuksia.",
+ "Every deal structured on its own terms and curated to your exact needs.": "Jokainen kauppa sovitaan omilla ehdoillaan ja räätälöidään juuri sinun tarpeisiisi.",
+ "Let's structure your next move.": "Suunnitellaan seuraava siirtosi.",
+ "Tell me where you are tax resident, how you trade and where you bank. More options available also, including trust structures.": "Kerro, missä olet verotuksellisesti asuva, miten käyt kauppaa ja missä pankkiasiasi ovat. Myös muita vaihtoehtoja on saatavilla, mukaan lukien trust-rakenteet.",
+ "Primary booking": "Ensisijainen ajanvaraus",
+ "Book a free confidential 20-minute scoping call via the Google Form. No upfront fee. Share a few details and choose a time that suits you.": "Varaa maksuton ja luottamuksellinen 20 minuutin kartoituspuhelu Google Formsilla. Ei ennakkomaksua. Kerro muutama tieto ja valitse sinulle sopiva aika.",
+ "WhatsApp (Fastest)": "WhatsApp (nopein)",
+ "Instagram DM": "Instagram-viesti",
+ "Phone": "Puhelin",
+ "Direct Email": "Sähköposti suoraan",
+ "Prepare your private brief": "Valmistele yksityinen toimeksiantosi",
+ "Answer a few questions and receive a formatted brief. Send it via WhatsApp or email, or copy it. Nothing is stored on this page.": "Vastaa muutamaan kysymykseen ja saat valmiiksi muotoillun yhteenvedon. Lähetä se WhatsAppilla tai sähköpostilla tai kopioi se. Tälle sivulle ei tallenneta mitään.",
+ "Full name": "Koko nimi",
+ "Your name": "Nimesi",
+ "Email": "Sähköposti",
+ "Current tax residency": "Nykyinen verotuksellinen asuinpaikka",
+ "e.g. Finland / UK / Germany": "esim. Suomi / Britannia / Saksa",
+ "Preferred jurisdiction": "Toivottu kohdemaa",
+ "US LLC (Ask for quote)": "US LLC (pyydä tarjous)",
+ "Cyprus (Ask for quote)": "Kypros (pyydä tarjous)",
+ "Trust Structure": "Trust-rakenne",
+ "Multi-Jurisdiction or Other": "Useampi kohdemaa tai muu",
+ "Not sure yet, please advise": "En ole vielä varma, pyydän neuvoa",
+ "Annual profit tier": "Vuosivoiton taso",
+ "Other / Pre-scale": "Muu / ennen kasvuvaihetta",
+ "Target timeline": "Tavoiteaikataulu",
+ "Immediately": "Heti",
+ "1 - 3 months": "1–3 kuukautta",
+ "Exploring options": "Kartoitan vaihtoehtoja",
+ "Short brief": "Lyhyt kuvaus",
+ "Your business model, clients and suppliers, banking needs and what you want to achieve.": "Liiketoimintamallisi, asiakkaasi ja toimittajasi, pankkitarpeesi ja se, mitä haluat saavuttaa.",
+ "Prepare My Private Brief": "Valmistele yksityinen yhteenvetoni",
+ "Your private brief": "Yksityinen yhteenvetosi",
+ "Choose how to send it. WhatsApp works directly inside Instagram's mobile browser.": "Valitse, miten lähetät sen. WhatsApp toimii suoraan Instagramin mobiiliselaimessa.",
+ "Send via WhatsApp": "Lähetä WhatsAppilla",
+ "Open in Email App": "Avaa sähköpostisovelluksessa",
+ "Copy Brief to Clipboard": "Kopioi yhteenveto leikepöydälle",
+ "Brief Copied": "Yhteenveto kopioitu",
+ "Select and copy the brief above": "Valitse ja kopioi yllä oleva yhteenveto",
+ "Please add your full name and email.": "Lisää koko nimesi ja sähköpostiosoitteesi.",
+ "Your brief is ready below.": "Yhteenvetosi on valmis alla.",
+ "DM @janneromppanenn": "Viesti @janneromppanenn",
+ "Nordic Management FZE LLC · Ajman, United Arab Emirates ·": "Nordic Management FZE LLC · Ajman, Yhdistyneet arabiemiirikunnat ·",
+ "Information on this page is general and illustrative and does not constitute tax, legal or investment advice. Tax outcomes depend on personal tax residency, management and control, CFC rules, substance and corporate structure. Bank account opening is subject to each bank's independent due diligence and approval. Every engagement is bespoke: tailored to your structure, with a clear fixed-fee scope provided after an initial scoping call.": "Tämän sivun tiedot ovat yleisiä ja havainnollistavia, eivätkä ne ole vero-, laki- tai sijoitusneuvontaa. Verotus riippuu henkilökohtaisesta verotuksellisesta asuinpaikasta, johdosta ja määräysvallasta, väliyhteisösäännöistä, substanssista ja yritysrakenteesta. Pankkitilin avaus riippuu kunkin pankin omasta selonotosta ja hyväksynnästä. Jokainen toimeksianto on räätälöity rakenteesi mukaan, ja selkeä kiinteähintainen laajuus annetaan ensimmäisen kartoituspuhelun jälkeen.",
+ "Privacy Notice & Terms": "Tietosuojaseloste ja ehdot",
+ "Privacy.": "Tietosuoja.",
+ "Contact details and information you share by form, email, WhatsApp, Instagram or phone are used solely to respond to your consultation inquiry and to prepare a proposed scope. They are not sold or shared for third-party advertising. Messages sent through WhatsApp, Instagram or email are also processed under those providers' own privacy terms. You may ask at any time to access or delete your details by writing to janne@nordicmanagementllc.com.": "Lomakkeella, sähköpostilla, WhatsAppilla, Instagramissa tai puhelimitse antamiasi yhteystietoja ja tietoja käytetään vain konsultaatiopyyntöösi vastaamiseen ja ehdotetun laajuuden valmisteluun. Niitä ei myydä eikä luovuteta kolmansien osapuolten mainontaan. WhatsAppin, Instagramin tai sähköpostin kautta lähetettyjä viestejä käsitellään myös näiden palveluntarjoajien omien tietosuojaehtojen mukaisesti. Voit milloin tahansa pyytää tietojesi tarkastamista tai poistamista kirjoittamalla osoitteeseen janne@nordicmanagementllc.com.",
+ "Terms.": "Ehdot.",
+ "Content on this page is informational only and is not formal tax, legal or investment advice. Tax and banking outcomes depend on your personal circumstances and on third parties such as banks and authorities, and are not guaranteed. Any engagement is governed by a separate written agreement and fixed-fee scope.": "Tämän sivun sisältö on vain tiedoksi, eikä se ole muodollista vero-, laki- tai sijoitusneuvontaa. Vero- ja pankkiasioiden lopputulos riippuu henkilökohtaisista olosuhteistasi ja kolmansista osapuolista, kuten pankeista ja viranomaisista, eikä sitä taata. Toimeksiantoa säätelee erillinen kirjallinen sopimus ja kiinteähintainen laajuus.",
+ "Who It's Built For": "Kenelle sopii",
+ "Digital Nomads": "Diginomadit",
+ "Aspiring Nomads": "Nomadielämän aloittajat",
+ "Starting & Growing E-Commerce Founders": "Aloittavat ja kasvavat verkkokauppayrittäjät",
+ "Consultants & Advisors": "Konsultit ja asiantuntijat",
+ "Remote Workers": "Etätyöntekijät",
+ "Tax-Conscious Entrepreneurs": "Yrittäjät, jotka eivät halua maksaa turhia veroja",
+ "High-tax Europe": "Korkean verotuksen Eurooppa",
+ "Combined ~48% burden": "Yhdistetty rasitus noin 48 %",
+ "Cantonal average ~14.4%": "Kantonien keskiarvo noin 14,4 %",
+ "0% up to AED 375k, then 9%": "0 % 375 000 AED:iin asti, sitten 9 %",
+ "Qualifying offshore profits": "Ehdot täyttävät offshore-voitot",
+ "Profits distributed, 15%": "Voitot jaettu, 15 %",
+ "Profits retained, 0%": "Voitot pidätetty, 0 %",
+ "Foreign-sourced income": "Ulkomailta saatu tulo",
+ "Benchmark": "Vertailutaso",
+ "Language": "Kieli",
+ "Savings": "Säästöt",
+ "Admin": "Hallinto",
+ "Banking": "Pankkiasiat",
+ "Book a Call (Google Form)": "Varaa maksuton puhelu (Google Form)",
+ "Nordic Management · International Company Formation": "Nordic Management · Kansainvälinen yrityksen perustaminen",
+ "Open a company in one of these jurisdictions starting at the prices shown. I'll help you out.": "Perusta yritys johonkin näistä kohdemaista näytetyillä alkaen-hinnoilla. Autan sinua.",
+ "More options available also.": "Myös muita vaihtoehtoja on saatavilla.",
+ "Calculate Your Savings": "Laske säästösi",
+ "Starting prices": "Alkaen-hinnat",
+ "· Ask for quote": "· Pyydä tarjous",
+ "Founder · Nordic Management": "Perustaja · Nordic Management",
+ "Starting Packages": "Aloituspaketit",
+ "Proven jurisdictions. One trusted guide.": "Tunnetut kohdemaat. Yksi luotettava opas.",
+ "Starting prices for company formation and setup assistance in the UAE, Hong Kong, Georgia and Panama. Switzerland, US LLC and Cyprus are available on request. The final scope depends on your residency, activity and structure.": "Alkaen-hinnat yrityksen perustamiselle ja perustamisavulle Arabiemiirikunnissa, Hongkongissa, Georgiassa ja Panamassa. Sveitsi, US LLC ja Kypros ovat saatavilla pyynnöstä. Lopullinen laajuus riippuu asuinpaikastasi, toiminnastasi ja rakenteestasi.",
+ "Starting at": "Alkaen",
+ "0% personal income tax.": "0 % henkilön tulovero.",
+ "0% corporate tax on taxable income up to AED 375,000, and 9% above that.": "0 % yhteisövero verotettavaan tuloon 375 000 AED:iin asti ja 9 % sen yli.",
+ "Global business hub with strong multi-currency banking.": "Kansainvälinen liiketoimintakeskus, jossa on vahvat monivaluuttaiset pankkipalvelut.",
+ "0% tax on offshore profits under the territorial system.": "0 % vero offshore-voitoista alueellisen järjestelmän mukaan.",
+ "8.25% on the first HKD 2 million of local profits.": "8,25 % paikallisten voittojen ensimmäiseen 2 miljoonaan HKD:iin asti.",
+ "Gateway for international trade and Asian markets.": "Portti kansainväliseen kauppaan ja Aasian markkinoille.",
+ "0% on retained LLC profits, and 15% when profits are distributed.": "0 % LLC-yhtiön pidätetyistä voitoista ja 15 %, kun voitot jaetaan.",
+ "A 1% small business regime is available for qualifying sole proprietors.": "Ehdot täyttäville yksityisille elinkeinonharjoittajille on saatavilla 1 %:n pienyritysjärjestelmä.",
+ "Lean, low-cost base between Europe and Asia.": "Kevyt ja edullinen tukikohta Euroopan ja Aasian välissä.",
+ "0% tax on foreign-sourced income under the territorial system.": "0 % vero ulkomailta saadusta tulosta alueellisen järjestelmän mukaan.",
+ "USD-based economy and established international banking.": "Dollariin perustuva talous ja vakiintuneet kansainväliset pankkipalvelut.",
+ "Long-standing holding and trading jurisdiction.": "Pitkään käytetty holding- ja kaupankäyntimaa.",
+ "Tax & Annual Savings": "Verotus ja vuosisäästöt",
+ "See what staying in a high-tax system costs you.": "Katso, mitä korkean verotuksen järjestelmässä pysyminen maksaa sinulle.",
+ "Choose your annual profit and compare an illustrative combined corporate and dividend burden of about 48% in typical high-tax Europe with each jurisdiction.": "Valitse vuosivoittosi ja vertaa tyypillisen korkean verotuksen Euroopan noin 48 %:n havainnollistavaa yhteisö- ja osinkoverorasitusta kuhunkin kohdemaahan.",
+ "Annual saving vs. high-tax Europe": "Säästö vs. korkean verotuksen Eurooppa",
+ "illustrative 48% combined corporate, dividend and personal effective burden.": "havainnollistava 48 %:n yhdistetty yhteisö-, osinko- ja henkilöverorasitus.",
+ "0% corporate tax up to AED 375,000 of taxable income (about €95,400), 9% above; 0% personal income tax.": "0 % yhteisövero verotettavaan tuloon 375 000 AED:iin asti (noin 95 400 €) ja 9 % sen yli; 0 % henkilön tulovero.",
+ "qualifying offshore profits at 0% under the territorial system.": "ehdot täyttävät offshore-voitot 0 % alueellisen järjestelmän mukaan.",
+ "0% on retained LLC profits; 15% when profits are distributed.": "0 % LLC-yhtiön pidätetyistä voitoista; 15 %, kun voitot jaetaan.",
+ "foreign-sourced income at 0% under the territorial system.": "ulkomailta saatu tulo 0 % alueellisen järjestelmän mukaan.",
+ "Currency:": "Valuutta:",
+ "AED converted at about €1 = AED 3.93.": "AED muunnettu kurssilla noin 1 € = 3,93 AED.",
+ "Illustrative estimates for comparison only. Actual tax outcomes depend on personal tax residency, substance, and corporate structure.": "Havainnollistavat arviot vain vertailua varten. Todellinen verotus riippuu henkilökohtaisesta verotuksellisesta asuinpaikasta, substanssista ja yritysrakenteesta.",
+ "Minimal Admin": "Kevyt hallinto",
+ "Accounting and audit, kept simple.": "Kirjanpito ja tilintarkastus pidetään yksinkertaisina.",
+ "A company only helps if it is easy to run. Here is how bookkeeping, audit and annual filing compare, and where turnkey local compliance support takes the work off your desk.": "Yritys auttaa vain, jos sitä on helppo pyörittää. Tässä vertaillaan kirjanpitoa, tilintarkastusta ja vuosi-ilmoituksia sekä sitä, miten avaimet käteen -periaatteella toimiva paikallinen tuki siirtää työn pois pöydältäsi.",
+ "Light to moderate": "Kevyt tai kohtalainen",
+ "Bookkeeping": "Kirjanpito",
+ "Standard accounting records; VAT registration only above the mandatory threshold.": "Tavanomainen kirjanpito; arvonlisäverorekisteröinti vain pakollisen rajan ylittyessä.",
+ "Audit & annual filing": "Tilintarkastus ja vuosi-ilmoitukset",
+ "Annual corporate tax return. Audit depends on the free zone or mainland licence and on revenue.": "Vuosittainen yhteisöveroilmoitus. Tilintarkastus riippuu vapaa-alueen tai manneralueen luvasta ja liikevaihdosta.",
+ "Setup timeline": "Perustamisen aikataulu",
+ "Often a few days to a few weeks, depending on the zone and activity.": "Usein muutamasta päivästä muutamaan viikkoon alueesta ja toiminnasta riippuen.",
+ "Local compliance support": "Paikallinen velvoitteiden tuki",
+ "Turnkey bookkeeping, corporate tax filing and licence renewal support.": "Avaimet käteen -kirjanpito, yhteisöveroilmoitus ja luvan uusimisen tuki.",
+ "Moderate": "Kohtalainen",
+ "Proper books and records required throughout the year.": "Asianmukainen kirjanpito vaaditaan koko vuoden ajan.",
+ "Annual statutory audit by a Hong Kong CPA, plus profits tax return and annual return.": "Vuosittainen lakisääteinen tilintarkastus hongkongilaisen tilintarkastajan toimesta sekä voittoveroilmoitus ja vuosi-ilmoitus.",
+ "Incorporation is typically quick; the bank account takes longer.": "Perustaminen on yleensä nopeaa; pankkitili vie pidempään.",
+ "Turnkey company secretary, bookkeeping and audit coordination.": "Avaimet käteen -yhtiösihteeri sekä kirjanpidon ja tilintarkastuksen koordinointi.",
+ "Light": "Kevyt",
+ "Straightforward online accounting through the Revenue Service portal.": "Selkeä sähköinen kirjanpito verohallinnon portaalissa.",
+ "Monthly profit-tax declarations; statutory audit generally only for larger or regulated companies.": "Kuukausittaiset voittoveroilmoitukset; lakisääteinen tilintarkastus yleensä vain suuremmille tai säännellyille yrityksille.",
+ "Registration is typically fast.": "Rekisteröinti on yleensä nopea.",
+ "Turnkey local accountant for declarations and filings.": "Avaimet käteen -paikallinen kirjanpitäjä ilmoituksia varten.",
+ "Accounting records kept and available to the registered agent.": "Kirjanpitoaineisto säilytetään ja on rekisteröidyn edustajan saatavilla.",
+ "Annual franchise tax and accounting-records compliance; no general statutory audit for ordinary companies.": "Vuosittainen franchise-vero ja kirjanpitoaineiston velvoitteet; tavallisilla yhtiöillä ei ole yleistä lakisääteistä tilintarkastusta.",
+ "Turnkey registered agent and accounting-records support.": "Avaimet käteen -rekisteröity edustaja ja kirjanpitoaineiston tuki.",
+ "General overview only. Obligations depend on the entity type, licence, activity and size of the company, and can change. Banking timelines depend on the bank's own due diligence.": "Vain yleinen katsaus. Velvoitteet riippuvat yhtiömuodosta, luvasta, toiminnasta ja yrityksen koosta, ja ne voivat muuttua. Pankkiaikataulut riippuvat pankin omasta selonotosta.",
+ "Corporate Banking": "Yrityspankkipalvelut",
+ "Accounts, currencies and treasury that work across borders.": "Tilit, valuutat ja kassanhallinta, jotka toimivat rajojen yli.",
+ "A company is only operational once it can receive, hold and move money. I help you prepare a bank-ready file and approach the right banks and payment institutions for your activity.": "Yritys on toimintakykyinen vasta, kun se voi vastaanottaa, säilyttää ja siirtää rahaa. Autan valmistelemaan pankkivalmiin aineiston ja lähestymään toimintaasi sopivia pankkeja ja maksulaitoksia.",
+ "Hold and convert USD, EUR, AED, HKD and GBP in one operating setup.": "Säilytä ja vaihda USD-, EUR-, AED-, HKD- ja GBP-valuuttoja yhdessä kokonaisuudessa.",
+ "International wires & treasury flexibility": "Kansainväliset maksut ja joustava kassanhallinta",
+ "Receive client payments globally, pay suppliers, and place surplus cash on deposit or in treasury products.": "Vastaanota asiakasmaksuja maailmanlaajuisesti, maksa toimittajille ja sijoita ylimääräinen kassa talletuksiin tai kassanhallintatuotteisiin.",
+ "Bank-ready documentation": "Pankkivalmis dokumentaatio",
+ "Hub": "Keskus",
+ "Typical account currencies": "Tyypilliset tilivaluutat",
+ "Treasury profile": "Kassanhallinnan profiili",
+ "Deposits and treasury placements in AED and USD; international transfers.": "Talletukset ja kassasijoitukset AED- ja USD-valuutoissa; kansainväliset siirrot.",
+ "Multi-currency deposits and time deposits; strong trade-finance access.": "Monivaluuttatalletukset ja määräaikaistalletukset; vahva pääsy kaupparahoitukseen.",
+ "Multi-currency accounts; deposits in GEL, USD and EUR.": "Monivaluuttatilit; talletukset GEL-, USD- ja EUR-valuutoissa.",
+ "USD-based accounts; international wire access.": "Dollariin perustuvat tilit; kansainväliset siirrot.",
+ "Account opening is always subject to each bank's approval and due diligence. Interest and treasury rates vary by bank, currency, and deposit terms.": "Tilin avaus riippuu aina kunkin pankin hyväksynnästä ja selonotosta. Korot ja kassanhallinnan ehdot vaihtelevat pankin, valuutan ja talletusehtojen mukaan.",
+ "Tell me where you live, how you trade and where you bank. I'll help you choose the right jurisdiction. More options available also.": "Kerro, missä asut, miten käyt kauppaa ja missä pankkiasiasi ovat. Autan valitsemaan oikean kohdemaan. Myös muita vaihtoehtoja on saatavilla.",
+ "Book a free call through the Google Form. No upfront fee. Share a few details and choose the jurisdiction you are interested in, including Switzerland, US LLC, Cyprus or a trust structure.": "Varaa maksuton puhelu Google Formsilla. Ei ennakkomaksua. Kerro muutama tieto ja valitse kohdemaa, joka kiinnostaa, mukaan lukien Sveitsi, US LLC, Kypros tai trust-rakenne.",
+ "Phone / WhatsApp": "Puhelin / WhatsApp",
+ "Request a consultation": "Pyydä konsultaatio",
+ "Fill in the details and your email app opens a pre-filled message to janne@nordicmanagementllc.com.": "Täytä tiedot, niin sähköpostisovelluksesi avaa valmiiksi täytetyn viestin osoitteeseen janne@nordicmanagementllc.com.",
+ "Name": "Nimi",
+ "Switzerland (Ask for quote)": "Sveitsi (pyydä tarjous)",
+ "Other / More options": "Muu / lisää vaihtoehtoja",
+ "Annual revenue / profit": "Vuotuinen liikevaihto / voitto",
+ "Under €150,000": "Alle 150 000 €",
+ "Over €2,000,000": "Yli 2 000 000 €",
+ "Short note": "Lyhyt viesti",
+ "Your residency, business activity, and what you want to achieve.": "Asuinpaikkasi, liiketoimintasi ja se, mitä haluat saavuttaa.",
+ "Please add your name and email.": "Lisää nimesi ja sähköpostiosoitteesi.",
+ "Opening your email app with the request pre-filled…": "Avataan sähköpostisovelluksesi valmiiksi täytetyllä pyynnöllä…",
+ "Starting prices for company formation and setup assistance. Final scope depends on residency and structure. Information on this page is general and illustrative and does not constitute tax, legal or investment advice. Tax outcomes depend on personal tax residency, substance and corporate structure.": "Alkaen-hinnat yrityksen perustamiselle ja perustamisavulle. Lopullinen laajuus riippuu asuinpaikasta ja rakenteesta. Tämän sivun tiedot ovat yleisiä ja havainnollistavia, eivätkä ne ole vero-, laki- tai sijoitusneuvontaa. Verotus riippuu henkilökohtaisesta verotuksellisesta asuinpaikasta, substanssista ja yritysrakenteesta.",
+ "How We Start": "Näin aloitamme",
+ "Onboarding Deposit": "Aloitusmaksu verkossa",
+ "To reserve and initiate the project after the call, pay the onboarding deposit online: a €500 booking deposit credited toward formation, or a €2,000 kickoff deposit.": "Varataksesi ja käynnistääksesi projektin puhelun jälkeen maksat aloitusmaksun verkossa: 500 €:n varausmaksu hyvitetään perustamisesta, tai 2 000 €:n käynnistysmaksu.",
+ "Three clear steps.": "Kolme selkeää vaihetta.",
+ "Select the brief text and copy it.": "Valitse yhteenvedon teksti ja kopioi se.",
+ "Book a Free Call via Google Form": "Varaa maksuton puhelu Google Formsilla",
+ "Book a Free Call (Google Form)": "Varaa maksuton puhelu (Google Form)",
+ "Free Call": "Maksuton puhelu",
+ "Primary": "Päävalikko",
+ "More jurisdictions": "Lisää kohdemaita",
+ "Website": "Verkkosivusto",
+ "Nordic Management | Private International Structuring for Founders and CEOs": "Nordic Management | Kansainvälinen yksityinen strukturointi perustajille ja toimitusjohtajille",
+ "Nordic Management — Company Formation in the UAE, Hong Kong, Georgia & Panama": "Nordic Management | Yrityksen perustaminen: UAE, Hongkong, Georgia ja Panama",
+ "You receive the tailored structure and fixed-fee scope in writing.": "Saat räätälöidyn rakennesuunnitelman ja kiinteähintaisen laajuuden kirjallisena."
+};
+  var lang = "en";
+  var origText = new WeakMap(), lastText = new WeakMap();
+  var origAttr = new WeakMap(), lastAttr = new WeakMap();
+  var ATTRS = ["placeholder", "aria-label", "alt", "data-label", "title"];
+  var titleEn = document.title;
+
+  function tr(s) {
+    var key = s.replace(/\s+/g, " ").trim();
+    if (!key) return null;
+    if (Object.prototype.hasOwnProperty.call(FI, key)) return FI[key];
+    var m;
+    if ((m = key.match(/^(.*?)\s+effective$/))) return m[1] + " efektiivinen";
+    if ((m = key.match(/^Profit tier set from the simulator: (.*)$/))) return "Voittotaso asetettu laskurista: " + m[1] + ".";
+    return null;
+  }
+  function withSpace(original, translated) {
+    var lead = original.match(/^\s*/)[0], tail = original.match(/\s*$/)[0];
+    return lead + translated + tail;
+  }
+  function skip(node) { if (node.parentNode && node.parentNode.nodeType === 1 && node.parentNode.classList.contains("lang-switch")) return false;
+    var p = node.parentNode;
+    while (p && p.nodeType === 1) {
+      var t = p.nodeName;
+      if (t === "SCRIPT" || t === "STYLE" || t === "NOSCRIPT" || t === "PRE" || (p.classList && p.classList.contains("lang-switch"))) return true;
+      p = p.parentNode;
+    }
+    return false;
+  }
+  function doText(n) {
+    if (skip(n)) return;
+    var cur = n.nodeValue;
+    var en = origText.get(n);
+    if (en === undefined || (cur !== lastText.get(n) && cur !== en)) { en = cur; origText.set(n, en); }
+    var next = en;
+    if (lang === "fi") { var t = tr(en); if (t !== null) next = withSpace(en, t); }
+    if (cur !== next) n.nodeValue = next;
+    lastText.set(n, next);
+  }
+  function doAttr(el, a) {
+    if (!el.hasAttribute(a)) return;
+    if (el.classList && el.classList.contains("lang-switch") && a !== "aria-label") return;
+    var store = origAttr.get(el); if (!store) { store = {}; origAttr.set(el, store); }
+    var lasts = lastAttr.get(el); if (!lasts) { lasts = {}; lastAttr.set(el, lasts); }
+    var cur = el.getAttribute(a);
+    var en = store[a];
+    if (en === undefined || (cur !== lasts[a] && cur !== en)) { en = cur; store[a] = en; }
+    var next = en;
+    if (lang === "fi") { var t = tr(en); if (t !== null) next = t; }
+    if (cur !== next) el.setAttribute(a, next);
+    lasts[a] = next;
+  }
+  function lockOptions() {
+    Array.prototype.forEach.call(document.querySelectorAll("option"), function (o) {
+      if (!o.hasAttribute("value")) o.setAttribute("value", o.textContent.trim());
+    });
+  }
+  function apply() {
+    lockOptions();
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(doText);
+    Array.prototype.forEach.call(document.querySelectorAll("*"), function (el) {
+      ATTRS.forEach(function (a) { doAttr(el, a); });
+    });
+    var tt = lang === "fi" ? tr(titleEn) : null;
+    document.title = tt !== null && lang === "fi" ? tt : titleEn;
+    document.documentElement.lang = lang;
+    Array.prototype.forEach.call(document.querySelectorAll(".lang-switch button"), function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+  }
+  var pending = false;
+  var observer = new MutationObserver(function () {
+    if (pending) return;
+    pending = true;
+    setTimeout(function () { pending = false; observer.disconnect(); apply(); watch(); }, 0);
+  });
+  function watch() { observer.observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS }); }
+  function setLang(l, persist) {
+    lang = l === "fi" ? "fi" : "en";
+    observer.disconnect();
+    apply();
+    watch();
+    if (persist) { try { localStorage.setItem("nm-lang", lang); } catch (e) {} }
+  }
+  var initial = null;
+  try { var q = new URLSearchParams(location.search).get("lang"); if (q === "fi" || q === "en") initial = q; } catch (e) {}
+  if (!initial) { try { var s = localStorage.getItem("nm-lang"); if (s === "fi" || s === "en") initial = s; } catch (e) {} }
+  Array.prototype.forEach.call(document.querySelectorAll(".lang-switch button"), function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang"), true); });
+  });
+  setLang(initial || "en", false);
+  window.__nmSetLang = setLang;
+})();
 </script>
 </body>
 </html>
